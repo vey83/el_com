@@ -6,7 +6,7 @@ library(dplyr)
 library(purrr)
 library(openxlsx)
 
-source("functions.R")
+source("functions/datawrapper_functions.R")
 
 dw_key <- Sys.getenv("DW_KEY")
 folderId = "437842"
@@ -35,4 +35,4 @@ for (chart_id in charts$id) {
   # Add the new entry to the summary table
   manual_chart_summary <- rbind(manual_chart_summary, new_entry)
 }
-openxlsx::write.xlsx(manual_chart_summary, "el_com_chart_summary.xlsx")
+openxlsx::write.xlsx(manual_chart_summary, "output/el_com_chart_summary.xlsx")

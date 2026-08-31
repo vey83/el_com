@@ -17,7 +17,8 @@ TEXT_IT <- paste0("<th>Gestori di rete</th>",
                   "<th>Utilizzazione della rete</th>",
                   "<th>Supplemento rete</th>")
 
-get_elcom_tarrifs_tooltip <- function(elec, mediane, lang) {
+# Function to create tooltips and save whole dataset
+get_elcom_tariffs_tooltip <- function(elec, mediane, lang) {
   #Tooltip
   elec_tooltip <- elec %>%
     filter(kategorie_name == "H4") %>%
@@ -66,4 +67,21 @@ get_elcom_tarrifs_tooltip <- function(elec, mediane, lang) {
   ## save
   write.csv(elec_tooltip,paste0("output/2026_elec_tooltip_", lang, ".csv"))
   return(elec_tooltip)
+}
+
+## Function to assign colour in map according to median val
+get_color <- function(value, mediane) {
+  if (is.na(value)) {
+    return("#cccccc")  # default gray when the value is missing
+  } else if (value >= mediane * 1.15) {
+    return("#d13728")  # more than 15% above
+  } else if (value > mediane * 1.05) {
+    return("#ee923c")  # 5% to 15% above
+  } else if (value >= mediane * 0.95 && value <= mediane * 1.05) {
+    return("#e6cc84")  # within 95% to 105% of the median
+  } else if (value > mediane * 0.85) {
+    return("#b0dac2")  # 5% to 15% below
+  } else {
+    return("#436b88")  # more than 15% below
+  }
 }

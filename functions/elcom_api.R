@@ -20,22 +20,24 @@ query_lindas <- function(query, endpoint = "https://lindas.admin.ch/query") {
 # ElCom electricity tariffs (price per municipality/operator/category) for a given year,
 # fetched directly from the LINDAS cube instead of a manually downloaded CSV file.
 # https://energy.ld.admin.ch/elcom/electricityprice
-get_elcom_tariffs <- function(year, product = "standard", endpoint = "https://lindas.admin.ch/query") {
+get_elcom_tariffs <- function(year, product = "standard", category = "H4", endpoint = "https://lindas.admin.ch/query") {
   qry <- sprintf('
 PREFIX cube: <https://cube.link/>
 PREFIX elcom: <https://energy.ld.admin.ch/elcom/electricityprice/dimension/>
 PREFIX schema: <http://schema.org/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-SELECT ?municipality_nr ?operator_id ?operator_name ?category ?total ?energy ?gridusage ?charge ?aidfee ?fixcosts
+SELECT ?municipality_nr ?operator_id ?operator_name ?category_name ?total ?energy ?gridusage ?charge ?aidfee ?fixcosts
 FROM <https://lindas.admin.ch/elcom/electricityprice>
 WHERE {
   <https://energy.ld.admin.ch/elcom/electricityprice> cube:observationSet/cube:observation ?obs .
 
+  BIND(<https://energy.ld.admin.ch/elcom/electricityprice/category/%s> AS ?category)
+
   ?obs a cube:Observation ;
     elcom:period "%d"^^xsd:gYear ;
     elcom:municipality ?municipality ;
-    elcom:category/schema:name ?category ;
+    elcom:category ?category ;
     elcom:operator ?operator ;
     elcom:product <https://energy.ld.admin.ch/elcom/electricityprice/product/%s> ;
     elcom:total ?total ;
@@ -45,11 +47,12 @@ WHERE {
     elcom:aidfee ?aidfee ;
     elcom:fixcosts ?fixcosts .
 
+  ?category schema:name ?category_name .
   ?operator schema:name ?operator_name .
 
   BIND(STRAFTER(STR(?municipality), "/municipality/") AS ?municipality_nr)
   BIND(STRAFTER(STR(?operator), "/operator/") AS ?operator_id)
-}', year, product)
+}', category, year, product)
 
   raw <- query_lindas(qry, endpoint = endpoint)
   
@@ -59,7 +62,7 @@ WHERE {
         gemeinde_nummer  = as.numeric(municipality_nr),
         netzbetreiber_id = operator_id,
         netzbetreiber    = operator_name,
-        kategorie_name   = category,
+        kategorie_name   = category_name,
         energie          = as.numeric(energy),
         abgaben          = as.numeric(charge),
         netznutzung      = as.numeric(gridusage),

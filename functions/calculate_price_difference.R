@@ -1,19 +1,19 @@
 library(tidyverse)
 
-source("sparql.R")
+source("functions/elcom_api.R")
 
 # Average price (category H4, standard household) per municipality for a given year
-get_h4_prices <- function(year) {
-  get_elcom_tariffs(year = year) %>%
+get_h4_prices <- function(elcom_tariffs) {
+  elcom_tariffs %>%
     filter(kategorie_name == "H4") %>%
     group_by(gemeinde_nummer) %>%
     summarise(total = mean(total, na.rm = TRUE), .groups = "drop")
 }
 
 # Build dataset for different prices
-get_diff_prices <- function(year, py_year, com_names) {
-  total_prioryear <- get_h4_prices(py_year) %>% rename(total_prioryear = total)
-  total_year <- get_h4_prices(year) %>% rename(total_year = total)
+get_diff_prices <- function(elcom_tariffs, elcom_tariffs_py, com_names) {
+  total_prioryear <- get_h4_prices(elcom_tariffs_py) %>% rename(total_prioryear = total)
+  total_year <- get_h4_prices(elcom_tariffs) %>% rename(total_year = total)
   
   diff_prix_alt <- total_year %>%
     left_join(total_prioryear, by = "gemeinde_nummer") %>%

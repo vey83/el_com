@@ -1,6 +1,8 @@
 ##########################
 ## Script purpose: Start here to get new data and update charts for power prices
-## Important to know: Make sure the environment variables (.Renviron) contain credentials for datawrapper (DW_KEY), db access and notification means 
+## Important to know: 
+## 1. Make sure the environment variables (.Renviron) contain credentials for datawrapper (DW_KEY), db access and notification means 
+## 2. Make sure Script runs from Project root directory
 ##  
 ## Author
 ## name: Tina Tuor
@@ -13,18 +15,17 @@ library(lubridate)
 library(tidyverse)
 library(futile.logger)
 
-source("sparql.R")
-source("elcom_tarrifs.R")
-source("difference.R")
-source("functions.R")
+source("functions/elcom_api.R")
+source("functions/elcom_tooltip.R")
+source("functions/calculate_price_difference.R")
+source("functions/datawrapper_functions.R")
+source("functions/general_functions.R")
 
-##########################      
-##  Check for new data  ##                
-##########################
-
+## Set years
 year <- 2026
 py_year <- year-1
 old_year <- py_year-1
+## Get list of communities
 com_names <- getCommunities()
 
 ## Chart params
@@ -35,13 +36,13 @@ folderId = "437842"
 
 while (hour(Sys.time()) < 18) {
   ## electricity tariffs — ELCOM data fetched directly via the LINDAS SPARQL API
-  ## (https://www.elcom.admin.ch/de/tarifdaten-und-visualisierungen), no manually downloaded CSV needed anymore.
-  elcom_tarrifs <- get_elcom_tariffs(year = year) 
+  ## (https://www.elcom.admin.ch/de/tarifdaten-und-visualisierungen)
+  elcom_tariffs <- get_elcom_tariffs(year = year) 
   flog.info("Fetched data for current year")
-  if (nrow(elcom_tarrifs) > 0) {
+  if (nrow(elcom_tariffs) > 0) {
     flog.info("Found data")
     ## Process data
-    elcom_tarrifs <- elcom_tarrifs %>%
+    elcom_tariffs <- elcom_tariffs %>%
       left_join(com_names, by = c("gemeinde_nummer" = "gemeinde_nr")) %>%
       mutate(total = round(total, 2),
              energie = round(energie, 2),
@@ -50,16 +51,18 @@ while (hour(Sys.time()) < 18) {
              netzzuschlag = round(netzzuschlag, 2)) %>%
       ungroup()
     ## Calculate Median val
-    mediane <- elcom_tarrifs %>%
+    mediane <- elcom_tariffs %>%
       filter(kategorie_name == "H4") %>%
       pull(total) %>%
       median(na.rm = TRUE)
     ## Add tooltip to get complete chart data
-    tarrifs_chartdata_fr <- get_elcom_tarrifs_tooltip(elcom_tarrifs, mediane, "fr")
-    tarrifs_chartdata_de <- get_elcom_tarrifs_tooltip(elcom_tarrifs, mediane, "de")
-    tarrifs_chartdata_it <- get_elcom_tarrifs_tooltip(elcom_tarrifs, mediane, "it")
+    tariffs_chartdata_fr <- get_elcom_tariffs_tooltip(elcom_tariffs, mediane, "fr")
+    tariffs_chartdata_de <- get_elcom_tariffs_tooltip(elcom_tariffs, mediane, "de")
+    tariffs_chartdata_it <- get_elcom_tariffs_tooltip(elcom_tariffs, mediane, "it")
     ## Get chartdata for price changes
-    diff_prices_chartdata <- get_diff_prices(year, py_year, com_names)
+    elcom_tariffs_py <- get_elcom_tariffs(year = py_year)
+    flog.info("Fetched prior year data")
+    diff_prices_chartdata <- get_diff_prices(elcom_tariffs, elcom_tariffs_py, com_names)
     ## Update charts
     charts <- dw_list_charts_byFolder(api_key = dw_key, folderId = folderId)
     tarrif_charts <- charts[!grepl(keyword_diff_charts, charts$title, ignore.case = TRUE),]
@@ -71,11 +74,11 @@ while (hour(Sys.time()) < 18) {
       metadata_chart <- DatawRappr::dw_retrieve_chart_metadata(chart_id)
       lang <- metadata_chart$content$language
       if (lang == "fr-FR") {
-        data <- tarrifs_chartdata_fr
+        data <- tariffs_chartdata_fr
       } else if (lang == "de-CH") {
-        data <- tarrifs_chartdata_de
+        data <- tariffs_chartdata_de
       } else {
-        tarrifs_chartdata_it
+        tariffs_chartdata_it
       }
       dw_data_to_chart(data, chart_id = chart_id, api_key = dw_key)
       dw_publish_chart(chart_id = chart_id, api_key = dw_key, 
@@ -88,7 +91,8 @@ while (hour(Sys.time()) < 18) {
     for (i in 1:nrow(diff_charts)) {
       chart_id <- diff_charts$id[i]
       dw_update_tooltip_years(chart_id = chart_id, 
-                              old_years = c(py_year, old_year), 
+                              old_years = c(py_year, old_year), # Comment for testing
+                              #old_years = c(year, py_year), # only for testing
                               new_years = c(year, py_year), 
                               api_key = dw_key)
       dw_data_to_chart(data, chart_id = chart_id, api_key = dw_key)
