@@ -17,9 +17,9 @@ dbDisconnectAll <- function(){
 getCommunities <- function() {
   ## Get community data
   con <- connectDB(db_name = 'masterdata')
-  sqlqry <- "SELECT BFS_Nr AS gemeinde_nr, 
-  Name_d AS gemeinde_d, Name_f AS gemeinde_f, Name_i AS gemeinde_i
-  FROM masterdata.locations;"
+  sqlqry <- "SELECT gemeinde_nr, 
+  gemeinde_d, gemeinde_f, gemeinde_i
+  FROM sda_votes.communities_metadata;"
   locations <- dbGetQuery(con, sqlqry)
   dbDisconnect(con)
   

@@ -137,7 +137,7 @@
 "136",226,24.14,27.51,"Schlatt ZH","Schlatt (ZH)","Schlatt ZH",-3.37,-12.25,12.25
 "137",227,24.14,27.51,"Seuzach","Seuzach","Seuzach",-3.37,-12.25,12.25
 "138",228,24.14,27.51,"Turbenthal","Turbenthal","Turbenthal",-3.37,-12.25,12.25
-"139",230,30.48,32.53,"Winterthur","Winterthour","Winterthur",-2.05,-6.3,6.3
+"139",230,30.48,32.53,"Winterthur","Winterthour","Winterthour",-2.05,-6.3,6.3
 "140",231,24.14,27.51,"Zell ZH","Zell (ZH)","Zell ZH",-3.37,-12.25,12.25
 "141",241,24.14,27.51,"Aesch ZH","Aesch (ZH)","Aesch ZH",-3.37,-12.25,12.25
 "142",242,24.14,27.51,"Birmensdorf ZH","Birmensdorf (ZH)","Birmensdorf ZH",-3.37,-12.25,12.25
@@ -203,25 +203,25 @@
 "202",361,27.7,28.6,"Zollikofen","Zollikofen","Zollikofen",-0.9,-3.15,3.15
 "203",362,27.7,28.6,"Ittigen","Ittigen","Ittigen",-0.9,-3.15,3.15
 "204",363,27.7,28.6,"Ostermundigen","Ostermundigen","Ostermundigen",-0.9,-3.15,3.15
-"205",371,29.54,31.05,"Biel BE","Bienne","Biel BE",-1.51,-4.86,4.86
-"206",372,27.7,28.6,"Leubringen","Evilard","Leubringen",-0.9,-3.15,3.15
+"205",371,29.54,31.05,"Biel BE","Bienne","Bienne",-1.51,-4.86,4.86
+"206",372,27.7,28.6,"Leubringen","Evilard","Evilard",-0.9,-3.15,3.15
 "207",381,30.36,33.81,"Arch","Arch","Arch",-3.45,-10.2,10.2
 "208",382,33.03,26.6,"Büetigen","Büetigen","Büetigen",6.43,24.17,24.17
 "209",383,38.77,38.16,"Büren an der Aare","Büren an der Aare","Büren an der Aare",0.61,1.6,1.6
 "210",385,32.88,34.25,"Diessbach bei Büren","Diessbach bei Büren","Diessbach bei Büren",-1.37,-4,4
 "211",386,27.7,28.6,"Dotzigen","Dotzigen","Dotzigen",-0.9,-3.15,3.15
-"212",387,31.54,26.68,"Lengnau BE","Longeau","Lengnau BE",4.86,18.22,18.22
+"212",387,31.54,26.68,"Lengnau BE","Longeau","Longeau",4.86,18.22,18.22
 "213",388,30.36,33.38,"Leuzigen","Leuzigen","Leuzigen",-3.02,-9.05,9.05
 "214",389,27.7,28.6,"Meienried","Meienried","Meienried",-0.9,-3.15,3.15
 "215",390,27.7,28.6,"Meinisberg","Meinisberg","Meinisberg",-0.9,-3.15,3.15
 "216",391,36.7,38.05,"Oberwil bei Büren","Oberwil bei Büren","Oberwil bei Büren",-1.35,-3.55,3.55
-"217",392,34.03,32.85,"Pieterlen","Perles","Pieterlen",1.18,3.59,3.59
+"217",392,34.03,32.85,"Pieterlen","Perles","Perles",1.18,3.59,3.59
 "218",393,31.36,38.81,"Rüti bei Büren","Rüti bei Büren","Rüti bei Büren",-7.45,-19.2,19.2
 "219",394,37.69,37.25,"Wengi","Wengi","Wengi",0.44,1.18,1.18
 "220",401,30.82,31.19,"Aefligen","Aefligen","Aefligen",-0.37,-1.19,1.19
 "221",402,27.7,28.6,"Alchenstorf","Alchenstorf","Alchenstorf",-0.9,-3.15,3.15
 "222",403,30.83,31.2,"Bäriswil","Bäriswil","Bäriswil",-0.37,-1.19,1.19
-"223",404,31.93,34.96,"Burgdorf","Berthoud","Burgdorf",-3.03,-8.67,8.67
+"223",404,31.93,34.96,"Burgdorf","Berthoud","Berthoud",-3.03,-8.67,8.67
 "224",405,27.7,28.6,"Ersigen","Ersigen","Ersigen",-0.9,-3.15,3.15
 "225",406,32.08,42.54,"Hasle bei Burgdorf","Hasle bei Burgdorf","Hasle bei Burgdorf",-10.45,-24.57,24.57
 "226",407,27.7,28.6,"Heimiswil","Heimiswil","Heimiswil",-0.9,-3.15,3.15
@@ -248,7 +248,7 @@
 "247",438,27.7,28.6,"Orvin","Orvin","Orvin",-0.9,-3.15,3.15
 "248",441,30.13,30.68,"Renan BE","Renan (BE)","Renan BE",-0.55,-1.79,1.79
 "249",442,27.7,28.6,"Romont BE","Romont (BE)","Romont BE",-0.9,-3.15,3.15
-"250",443,32.57,33.07,"St. Immer","Saint-Imier","St. Immer",-0.5,-1.51,1.51
+"250",443,32.57,33.07,"St. Immer","Saint-Imier","Saint-Imier",-0.5,-1.51,1.51
 "251",444,27.7,28.6,"Sonceboz-Sombeval","Sonceboz-Sombeval","Sonceboz-Sombeval",-0.9,-3.15,3.15
 "252",445,30.23,30.78,"Sonvilier","Sonvilier","Sonvilier",-0.55,-1.79,1.79
 "253",446,31.3,32.05,"Tramelan","Tramelan","Tramelan",-0.75,-2.34,2.34
@@ -260,7 +260,7 @@
 "259",493,27.7,28.6,"Finsterhennen","Finsterhennen","Finsterhennen",-0.9,-3.15,3.15
 "260",494,27.7,28.6,"Gals","Gals","Gals",-0.9,-3.15,3.15
 "261",495,27.7,28.6,"Gampelen","Champion (Gampelen)","Gampelen",-0.9,-3.15,3.15
-"262",496,36.88,35.6,"Ins","Anet","Ins",1.28,3.6,3.6
+"262",496,36.88,35.6,"Ins","Anet","Anet",1.28,3.6,3.6
 "263",497,27.7,28.6,"Lüscherz","Lüscherz","Lüscherz",-0.9,-3.15,3.15
 "264",498,27.7,28.6,"Müntschemier","Müntschemier","Müntschemier",-0.9,-3.15,3.15
 "265",499,30.1,34.15,"Siselen","Siselen","Siselen",-4.05,-11.86,11.86
@@ -342,7 +342,7 @@
 "341",666,27.7,28.6,"Kriechenwil","Kriechenwil","Kriechenwil",-0.9,-3.15,3.15
 "342",667,27.7,28.6,"Laupen","Laupen","Laupen",-0.9,-3.15,3.15
 "343",668,27.7,28.6,"Mühleberg","Mühleberg","Mühleberg",-0.9,-3.15,3.15
-"344",669,27.28,28.9,"Münchenwiler","Villars-les-Moines","Münchenwiler",-1.62,-5.61,5.61
+"344",669,27.28,28.9,"Münchenwiler","Villars-les-Moines","Villars-les-Moines",-1.62,-5.61,5.61
 "345",670,27.7,28.6,"Neuenegg","Neuenegg","Neuenegg",-0.9,-3.15,3.15
 "346",671,27.7,28.6,"Wileroltigen","Wileroltigen","Wileroltigen",-0.9,-3.15,3.15
 "347",681,27.7,28.6,"Belprahon","Belprahon","Belprahon",-0.9,-3.15,3.15
@@ -359,14 +359,14 @@
 "358",704,27.7,28.6,"Roches BE","Roches (BE)","Roches BE",-0.9,-3.15,3.15
 "359",706,27.7,28.6,"Saicourt","Saicourt","Saicourt",-0.9,-3.15,3.15
 "360",707,27.7,28.6,"Saules BE","Saules (BE)","Saules BE",-0.9,-3.15,3.15
-"361",708,27.7,28.6,"Schelten","La Scheulte","Schelten",-0.9,-3.15,3.15
+"361",708,27.7,28.6,"Schelten","La Scheulte","La Scheulte",-0.9,-3.15,3.15
 "362",709,27.7,28.6,"Seehof","Seehof","Seehof",-0.9,-3.15,3.15
 "363",711,27.7,28.6,"Sorvilier","Sorvilier","Sorvilier",-0.9,-3.15,3.15
 "364",713,27.7,28.6,"Tavannes","Tavannes","Tavannes",-0.9,-3.15,3.15
 "365",715,27.7,28.6,"Rebévelier","Rebévelier","Rebévelier",-0.9,-3.15,3.15
 "366",716,27.7,28.6,"Petit-Val","Petit-Val","Petit-Val",-0.9,-3.15,3.15
 "367",717,27.7,28.6,"Valbirse","Valbirse","Valbirse",-0.9,-3.15,3.15
-"368",723,32.44,32.88,"Neuenstadt","La Neuveville","Neuenstadt",-0.44,-1.34,1.34
+"368",723,32.44,32.88,"Neuenstadt","La Neuveville","La Neuveville",-0.44,-1.34,1.34
 "369",724,30.58,31.32,"Nods","Nods","Nods",-0.75,-2.39,2.39
 "370",726,30.95,31.85,"Plateau de Diesse","Plateau de Diesse","Plateau de Diesse",-0.89,-2.79,2.79
 "371",731,35.76,40.65,"Aegerten","Aegerten","Aegerten",-4.89,-12.03,12.03
@@ -378,7 +378,7 @@
 "377",737,27.7,28.6,"Hermrigen","Hermrigen","Hermrigen",-0.9,-3.15,3.15
 "378",738,27.7,28.6,"Jens","Jens","Jens",-0.9,-3.15,3.15
 "379",739,27.7,28.6,"Ipsach","Ipsach","Ipsach",-0.9,-3.15,3.15
-"380",740,26.2,27.1,"Ligerz","Gléresse","Ligerz",-0.9,-3.32,3.32
+"380",740,26.2,27.1,"Ligerz","Gléresse","Gléresse",-0.9,-3.32,3.32
 "381",741,27.7,28.6,"Merzligen","Merzligen","Merzligen",-0.9,-3.15,3.15
 "382",742,27.7,28.6,"Mörigen","Mörigen","Mörigen",-0.9,-3.15,3.15
 "383",743,34.7,33.31,"Nidau","Nidau","Nidau",1.39,4.17,4.17
@@ -392,7 +392,7 @@
 "391",751,27.7,28.6,"Täuffelen","Täuffelen","Täuffelen",-0.9,-3.15,3.15
 "392",754,27.7,28.6,"Walperswil","Walperswil","Walperswil",-0.9,-3.15,3.15
 "393",755,27.7,28.6,"Worben","Worben","Worben",-0.9,-3.15,3.15
-"394",756,27.7,28.6,"Twann-Tüscherz","Douanne-Daucher","Twann-Tüscherz",-0.9,-3.15,3.15
+"394",756,27.7,28.6,"Twann-Tüscherz","Douanne-Daucher","Douanne-Daucher",-0.9,-3.15,3.15
 "395",761,26.2,27.1,"Därstetten","Därstetten","Därstetten",-0.9,-3.32,3.32
 "396",762,28.94,29.92,"Diemtigen","Diemtigen","Diemtigen",-0.98,-3.28,3.28
 "397",763,27.7,28.6,"Erlenbach im Simmental","Erlenbach im Simmental","Erlenbach im Simmental",-0.9,-3.15,3.15
@@ -408,11 +408,11 @@
 "407",786,28.38,28.73,"Schattenhalb","Schattenhalb","Schattenhalb",-0.34,-1.18,1.18
 "408",791,27.7,28.6,"Boltigen","Boltigen","Boltigen",-0.9,-3.15,3.15
 "409",792,27.7,28.6,"Lenk","Lenk","Lenk",-0.9,-3.15,3.15
-"410",793,32.52,32.37,"St. Stephan","Saint-Etienne","St. Stephan",0.14,0.43,0.43
+"410",793,32.52,32.37,"St. Stephan","Saint-Etienne","Saint-Etienne",0.14,0.43,0.43
 "411",794,27.7,28.6,"Zweisimmen","Zweisimmen","Zweisimmen",-0.9,-3.15,3.15
 "412",841,33.43,33.48,"Gsteig","Gsteig","Gsteig",-0.05,-0.15,0.15
 "413",842,27.7,28.6,"Lauenen","Lauenen","Lauenen",-0.9,-3.15,3.15
-"414",843,27.7,28.6,"Saanen","Gessenay","Saanen",-0.9,-3.15,3.15
+"414",843,27.7,28.6,"Saanen","Gessenay","Gessenay",-0.9,-3.15,3.15
 "415",852,27.7,28.6,"Guggisberg","Guggisberg","Guggisberg",-0.9,-3.15,3.15
 "416",853,27.7,28.6,"Rüschegg","Rüschegg","Rüschegg",-0.9,-3.15,3.15
 "417",855,27.7,28.6,"Schwarzenburg","Schwarzenburg","Schwarzenburg",-0.9,-3.15,3.15
@@ -459,7 +459,7 @@
 "458",939,29.9,30.8,"Steffisburg","Steffisburg","Steffisburg",-0.9,-2.92,2.92
 "459",940,41.09,39.48,"Teuffenthal BE","Teuffenthal (BE)","Teuffenthal BE",1.61,4.08,4.08
 "460",941,27.7,28.6,"Thierachern","Thierachern","Thierachern",-0.9,-3.15,3.15
-"461",942,29.35,30.62,"Thun","Thoune","Thun",-1.27,-4.15,4.15
+"461",942,29.35,30.62,"Thun","Thoune","Thoune",-1.27,-4.15,4.15
 "462",943,26.2,27.1,"Uebeschi","Uebeschi","Uebeschi",-0.9,-3.32,3.32
 "463",944,27.7,28.6,"Uetendorf","Uetendorf","Uetendorf",-0.9,-3.15,3.15
 "464",945,27.7,28.6,"Unterlangenegg","Unterlangenegg","Unterlangenegg",-0.9,-3.15,3.15
@@ -657,10 +657,10 @@
 "656",1711,21.88,28.84,"Zug","Zoug","Zugo",-6.96,-24.13,24.13
 "657",2008,27.28,28.9,"Châtillon FR","Châtillon (FR)","Châtillon FR",-1.62,-5.61,5.61
 "658",2011,27.28,28.9,"Cugy FR","Cugy (FR)","Cugy FR",-1.62,-5.61,5.61
-"659",2016,27.28,28.9,NA,NA,NA,-1.62,-5.61,5.61
+"659",2016,27.28,28.9,"Fétigny","Fétigny","Fétigny",-1.62,-5.61,5.61
 "660",2022,27.28,28.9,"Gletterens","Gletterens","Gletterens",-1.62,-5.61,5.61
 "661",2025,27.28,28.9,"Lully FR","Lully (FR)","Lully FR",-1.62,-5.61,5.61
-"662",2027,27.28,28.9,NA,NA,NA,-1.62,-5.61,5.61
+"662",2027,27.28,28.9,"Ménières","Ménières","Ménières",-1.62,-5.61,5.61
 "663",2029,27.28,28.9,"Montagny FR","Montagny (FR)","Montagny FR",-1.62,-5.61,5.61
 "664",2035,27.28,28.9,"Nuvilly","Nuvilly","Nuvilly",-1.62,-5.61,5.61
 "665",2038,28.69,29.04,"Prévondavaux","Prévondavaux","Prévondavaux",-0.35,-1.21,1.21
@@ -697,9 +697,9 @@
 "696",2130,28.65,28.65,"Crésuz","Crésuz","Crésuz",0,0,0
 "697",2131,28.65,28.65,"Echarlens","Echarlens","Echarlens",0,0,0
 "698",2134,27.28,28.9,"Grandvillard","Grandvillard","Grandvillard",-1.62,-5.61,5.61
-"699",2135,27.28,28.9,"Greyerz","Gruyères","Greyerz",-1.62,-5.61,5.61
+"699",2135,27.28,28.9,"Greyerz","Gruyères","Gruyères",-1.62,-5.61,5.61
 "700",2137,27.28,28.9,"Hauteville","Hauteville","Hauteville",-1.62,-5.61,5.61
-"701",2138,27.28,28.9,"Jaun","Bellegarde","Jaun",-1.62,-5.61,5.61
+"701",2138,27.28,28.9,"Jaun","Bellegarde","Bellegarde",-1.62,-5.61,5.61
 "702",2140,27.28,28.9,"Marsens","Marsens","Marsens",-1.62,-5.61,5.61
 "703",2143,28.65,28.65,"Morlon","Morlon","Morlon",0,0,0
 "704",2145,27.28,28.9,"Le Pâquier FR","Le Pâquier (FR)","Le Pâquier FR",-1.62,-5.61,5.61
@@ -737,34 +737,34 @@
 "736",2237,27.28,28.9,"Prez","Prez","Prez",-1.62,-5.61,5.61
 "737",2238,27.28,28.9,"Bois-d'Amont","Bois-d'Amont","Bois-d'Amont",-1.62,-5.61,5.61
 "738",2239,27.28,NA,"Grolley-Ponthaux","Grolley-Ponthaux","Grolley-Ponthaux",NA,NA,NA
-"739",2250,27.28,28.9,"Gurwolf","Courgevaux","Gurwolf",-1.62,-5.61,5.61
+"739",2250,27.28,28.9,"Gurwolf","Courgevaux","Courgevaux",-1.62,-5.61,5.61
 "740",2254,27.28,28.9,"Courtepin","Courtepin","Courtepin",-1.62,-5.61,5.61
 "741",2257,27.28,28.9,"Cressier FR","Cressier (FR)","Cressier FR",-1.62,-5.61,5.61
 "742",2258,27.28,28.9,"Fräschels","Fräschels","Fräschels",-1.62,-5.61,5.61
 "743",2261,27.28,28.9,"Greng","Greng","Greng",-1.62,-5.61,5.61
-"744",2262,27.28,28.9,"Gurmels","Cormondes","Gurmels",-1.62,-5.61,5.61
-"745",2265,27.28,28.9,"Kerzers","Chiètres (FR)","Kerzers",-1.62,-5.61,5.61
+"744",2262,27.28,28.9,"Gurmels","Cormondes","Cormondes",-1.62,-5.61,5.61
+"745",2265,27.28,28.9,"Kerzers","Chiètres (FR)","Chiètres",-1.62,-5.61,5.61
 "746",2266,27.28,28.9,"Kleinbösingen","Kleinbösingen","Kleinbösingen",-1.62,-5.61,5.61
-"747",2271,26.39,26.68,"Merlach","Meyriez","Merlach",-0.29,-1.09,1.09
+"747",2271,26.39,26.68,"Merlach","Meyriez","Meyriez",-0.29,-1.09,1.09
 "748",2272,27.28,28.9,"Misery-Courtion","Misery-Courtion","Misery-Courtion",-1.62,-5.61,5.61
-"749",2274,26.94,27.25,"Muntelier","Montilier","Muntelier",-0.3,-1.1,1.1
-"750",2275,27.39,28.35,"Murten","Morat","Murten",-0.96,-3.39,3.39
+"749",2274,26.94,27.25,"Muntelier","Montilier","Montilier",-0.3,-1.1,1.1
+"750",2275,27.39,28.35,"Murten","Morat","Morat",-0.96,-3.39,3.39
 "751",2276,27.28,28.9,"Ried bei Kerzers","Ried bei Kerzers","Ried bei Kerzers",-1.62,-5.61,5.61
-"752",2278,27.28,28.9,"Ulmiz","Ormey","Ulmiz",-1.62,-5.61,5.61
+"752",2278,27.28,28.9,"Ulmiz","Ormey","Ormey",-1.62,-5.61,5.61
 "753",2284,27.28,28.9,"Mont-Vully","Mont-Vully","Mont-Vully",-1.62,-5.61,5.61
 "754",2292,27.28,28.9,"Brünisried","Brünisried","Brünisried",-1.62,-5.61,5.61
-"755",2293,27.28,28.9,"Düdingen","Guin","Düdingen",-1.62,-5.61,5.61
-"756",2294,27.28,28.9,"Giffers","Chevrilles","Giffers",-1.62,-5.61,5.61
+"755",2293,27.28,28.9,"Düdingen","Guin","Guin",-1.62,-5.61,5.61
+"756",2294,27.28,28.9,"Giffers","Chevrilles","Chevrilles",-1.62,-5.61,5.61
 "757",2295,27.28,28.9,"Bösingen","Bösingen","Bösingen",-1.62,-5.61,5.61
 "758",2296,27.28,28.9,"Heitenried","Heitenried","Heitenried",-1.62,-5.61,5.61
-"759",2299,27.28,28.9,"Plaffeien","Planfayon","Plaffeien",-1.62,-5.61,5.61
+"759",2299,27.28,28.9,"Plaffeien","Planfayon","Planfayon",-1.62,-5.61,5.61
 "760",2300,27.28,28.9,"Plasselb","Plasselb","Plasselb",-1.62,-5.61,5.61
-"761",2301,27.28,28.9,"Rechthalten","Dirlaret","Rechthalten",-1.62,-5.61,5.61
-"762",2303,27.28,28.9,"St. Silvester","Saint-Silvestre","St. Silvester",-1.62,-5.61,5.61
-"763",2304,27.28,28.9,"St. Ursen","Saint-Ours","St. Ursen",-1.62,-5.61,5.61
+"761",2301,27.28,28.9,"Rechthalten","Dirlaret","Dirlaret",-1.62,-5.61,5.61
+"762",2303,27.28,28.9,"St. Silvester","Saint-Silvestre","Saint-Silvestre",-1.62,-5.61,5.61
+"763",2304,27.28,28.9,"St. Ursen","Saint-Ours","Saint-Ours",-1.62,-5.61,5.61
 "764",2305,27.28,28.9,"Schmitten FR","Schmitten (FR)","Schmitten FR",-1.62,-5.61,5.61
-"765",2306,27.28,28.9,"Tafers","Tavel","Tafers",-1.62,-5.61,5.61
-"766",2307,27.28,28.9,"Tentlingen","Tinterin","Tentlingen",-1.62,-5.61,5.61
+"765",2306,27.28,28.9,"Tafers","Tavel","Tavel",-1.62,-5.61,5.61
+"766",2307,27.28,28.9,"Tentlingen","Tinterin","Tinterin",-1.62,-5.61,5.61
 "767",2308,27.28,28.9,"Ueberstorf","Ueberstorf","Ueberstorf",-1.62,-5.61,5.61
 "768",2309,27.28,28.9,"Wünnewil-Flamatt","Wünnewil-Flamatt","Wünnewil-Flamatt",-1.62,-5.61,5.61
 "769",2321,27.28,28.9,"Attalens","Attalens","Attalens",-1.62,-5.61,5.61
@@ -843,7 +843,7 @@
 "842",2543,27.3,28.2,"Bettlach","Bettlach","Bettlach",-0.9,-3.19,3.19
 "843",2544,26.9,27.8,"Feldbrunnen-St. Niklaus","Feldbrunnen-St. Niklaus","Feldbrunnen-St. Niklaus",-0.9,-3.24,3.24
 "844",2545,27.3,28.2,"Flumenthal","Flumenthal","Flumenthal",-0.9,-3.19,3.19
-"845",2546,27.5,31.4,"Grenchen","Granges (SO)","Grenchen",-3.89,-12.39,12.39
+"845",2546,27.5,31.4,"Grenchen","Granges (SO)","Granges",-3.89,-12.39,12.39
 "846",2547,27.3,28.2,"Günsberg","Günsberg","Günsberg",-0.9,-3.19,3.19
 "847",2548,27.3,28.2,"Hubersdorf","Hubersdorf","Hubersdorf",-0.9,-3.19,3.19
 "848",2549,27.3,28.2,"Kammersrohr","Kammersrohr","Kammersrohr",-0.9,-3.19,3.19
@@ -905,7 +905,7 @@
 "904",2784,27.7,28.6,"Dittingen","Dittingen","Dittingen",-0.9,-3.15,3.15
 "905",2785,31.98,32.64,"Duggingen","Duggingen","Duggingen",-0.66,-2.02,2.02
 "906",2786,31.98,32.64,"Grellingen","Grellingen","Grellingen",-0.66,-2.02,2.02
-"907",2787,29.84,30.62,"Laufen","Laufon","Laufen",-0.78,-2.55,2.55
+"907",2787,29.84,30.62,"Laufen","Laufon","Laufon",-0.78,-2.55,2.55
 "908",2788,31.98,32.64,"Liesberg","Liesberg","Liesberg",-0.66,-2.02,2.02
 "909",2789,26.95,28.6,"Nenzlingen","Nenzlingen","Nenzlingen",-1.65,-5.77,5.77
 "910",2790,27.7,28.6,"Roggenburg","Roggenburg","Roggenburg",-0.9,-3.15,3.15
@@ -1302,7 +1302,7 @@
 "1301",4175,27.89,29.93,"Oeschgen","Oeschgen","Oeschgen",-2.04,-6.82,6.82
 "1302",4176,28.07,30.94,"Schwaderloch","Schwaderloch","Schwaderloch",-2.87,-9.28,9.28
 "1303",4177,20.03,24.24,"Sisseln","Sisseln","Sisseln",-4.21,-17.37,17.37
-"1304",4179,24.05,29.65,NA,NA,NA,-5.6,-18.89,18.89
+"1304",4179,24.05,29.65,"Ueken","Ueken","Ueken",-5.6,-18.89,18.89
 "1305",4181,26.91,26.83,"Wittnau","Wittnau","Wittnau",0.08,0.3,0.3
 "1306",4182,26.96,26.88,"Wölflinswil","Wölflinswil","Wölflinswil",0.08,0.3,0.3
 "1307",4183,26.27,28.34,"Zeihen","Zeihen","Zeihen",-2.07,-7.3,7.3
@@ -1378,7 +1378,7 @@
 "1377",4286,27.89,29.93,"Uerkheim","Uerkheim","Uerkheim",-2.04,-6.82,6.82
 "1378",4287,27.5,32.85,"Vordemwald","Vordemwald","Vordemwald",-5.35,-16.29,16.29
 "1379",4288,27.17,27.44,"Wiliberg","Wiliberg","Wiliberg",-0.27,-0.98,0.98
-"1380",4289,31.51,35.13,"Zofingen","Zofingue","Zofingen",-3.62,-10.3,10.3
+"1380",4289,31.51,35.13,"Zofingen","Zofingue","Zofingue",-3.62,-10.3,10.3
 "1381",4303,28.95,31.03,"Böttstein","Böttstein","Böttstein",-2.08,-6.7,6.7
 "1382",4304,27.78,29.93,"Döttingen","Döttingen","Döttingen",-2.15,-7.18,7.18
 "1383",4305,27.89,29.93,"Endingen","Endingen","Endingen",-2.04,-6.82,6.82
@@ -1915,11 +1915,11 @@
 "1914",6102,24.58,23.94,"Albinen","Albinen","Albinen",0.64,2.67,2.67
 "1915",6104,24.58,23.94,"Ergisch","Ergisch","Ergisch",0.64,2.67,2.67
 "1916",6109,24.58,23.94,"Inden","Inden","Inden",0.64,2.67,2.67
-"1917",6110,24.58,23.94,"Leuk","Loèche","Leuk",0.64,2.67,2.67
-"1918",6111,25.58,24.94,"Leukerbad","Loèche-les-Bains","Leukerbad",0.64,2.57,2.57
+"1917",6110,24.58,23.94,"Leuk","Loèche","Loèche",0.64,2.67,2.67
+"1918",6111,25.58,24.94,"Leukerbad","Loèche-les-Bains","Loèche-les-Bains",0.64,2.57,2.57
 "1919",6112,24.58,23.94,"Oberems","Oberems","Oberems",0.64,2.67,2.67
-"1920",6113,26.87,28.53,"Salgesch","Salquenen","Salgesch",-1.66,-5.82,5.82
-"1921",6116,24.58,23.94,"Varen","Varone","Varen",0.64,2.67,2.67
+"1920",6113,26.87,28.53,"Salgesch","Salquenen","Salquenen",-1.66,-5.82,5.82
+"1921",6116,24.58,23.94,"Varen","Varone","Varone",0.64,2.67,2.67
 "1922",6117,24.58,23.94,"Guttet-Feschel","Guttet-Feschel","Guttet-Feschel",0.64,2.67,2.67
 "1923",6118,24.58,23.94,"Gampel-Bratsch","Gampel-Bratsch","Gampel-Bratsch",0.64,2.67,2.67
 "1924",6119,24.58,23.94,"Turtmann-Unterems","Turtmann-Unterems","Turtmann-Unterems",0.64,2.67,2.67
@@ -1953,7 +1953,7 @@
 "1952",6195,31.74,32.49,"Ferden","Ferden","Ferden",-0.75,-2.31,2.31
 "1953",6197,31.74,32.49,"Kippel","Kippel","Kippel",-0.75,-2.31,2.31
 "1954",6198,24.62,24.47,"Niedergesteln","Niedergesteln","Niedergesteln",0.15,0.61,0.61
-"1955",6199,25.23,24.96,"Raron","Rarogne","Raron",0.27,1.08,1.08
+"1955",6199,25.23,24.96,"Raron","Rarogne","Rarogne",0.27,1.08,1.08
 "1956",6201,20.22,19.49,"Unterbäch","Unterbäch","Unterbäch",0.73,3.75,3.75
 "1957",6202,31.74,32.49,"Wiler (Lötschen)","Wiler (Lötschen)","Wiler (Lötschen)",-0.75,-2.31,2.31
 "1958",6203,28.52,28.96,"Mörel-Filet","Mörel-Filet","Mörel-Filet",-0.45,-1.55,1.55
@@ -1974,14 +1974,14 @@
 "1973",6239,26.87,28.53,"Icogne","Icogne","Icogne",-1.66,-5.82,5.82
 "1974",6240,26.87,28.53,"Lens","Lens","Lens",-1.66,-5.82,5.82
 "1975",6246,26.87,28.53,"Saint-Léonard","Saint-Léonard","Saint-Léonard",-1.66,-5.82,5.82
-"1976",6248,26.87,28.53,"Siders","Sierre","Siders",-1.66,-5.82,5.82
+"1976",6248,26.87,28.53,"Siders","Sierre","Sierre",-1.66,-5.82,5.82
 "1977",6252,26.87,28.53,"Anniviers","Anniviers","Anniviers",-1.66,-5.82,5.82
 "1978",6253,26.87,28.53,"Crans-Montana","Crans-Montana","Crans-Montana",-1.66,-5.82,5.82
 "1979",6254,26.87,28.53,"Noble-Contrée","Noble-Contrée","Noble-Contrée",-1.66,-5.82,5.82
 "1980",6261,26.87,28.53,"Arbaz","Arbaz","Arbaz",-1.66,-5.82,5.82
 "1981",6263,26.87,28.53,"Grimisuat","Grimisuat","Grimisuat",-1.66,-5.82,5.82
 "1982",6265,26.87,28.53,"Savièse","Savièse","Savièse",-1.66,-5.82,5.82
-"1983",6266,26.87,28.53,"Sitten","Sion","Sitten",-1.66,-5.82,5.82
+"1983",6266,26.87,28.53,"Sitten","Sion","Sion",-1.66,-5.82,5.82
 "1984",6267,26.87,28.53,"Veysonnaz","Veysonnaz","Veysonnaz",-1.66,-5.82,5.82
 "1985",6281,24.62,24.47,"Baltschieder","Baltschieder","Baltschieder",0.15,0.61,0.61
 "1986",6282,22.87,23.28,"Eisten","Eisten","Eisten",-0.41,-1.76,1.76
@@ -1993,12 +1993,12 @@
 "1992",6289,26.95,28.94,"Saas-Balen","Saas-Balen","Saas-Balen",-1.99,-6.88,6.88
 "1993",6290,26.66,27.77,"Saas-Fee","Saas-Fee","Saas-Fee",-1.11,-4,4
 "1994",6291,24.83,25.47,"Saas-Grund","Saas-Grund","Saas-Grund",-0.64,-2.51,2.51
-"1995",6292,27.61,27.56,"St. Niklaus","Saint-Nicolas","St. Niklaus",0.05,0.18,0.18
+"1995",6292,27.61,27.56,"St. Niklaus","Saint-Nicolas","Saint-Nicolas",0.05,0.18,0.18
 "1996",6293,23.24,23.89,"Stalden VS","Stalden (VS)","Stalden VS",-0.65,-2.72,2.72
 "1997",6294,26.18,26.12,"Staldenried","Staldenried","Staldenried",0.06,0.23,0.23
 "1998",6295,22.03,19.84,"Täsch","Täsch","Täsch",2.19,11.04,11.04
 "1999",6296,24.51,24.65,"Törbel","Törbel","Törbel",-0.14,-0.57,0.57
-"2000",6297,24.62,24.47,"Visp","Viège","Visp",0.15,0.61,0.61
+"2000",6297,24.62,24.47,"Visp","Viège","Viège",0.15,0.61,0.61
 "2001",6298,23.5,23.42,"Visperterminen","Visperterminen","Visperterminen",0.08,0.34,0.34
 "2002",6299,26.46,26.06,"Zeneggen","Zeneggen","Zeneggen",0.4,1.53,1.53
 "2003",6300,22.32,18.85,"Zermatt","Zermatt","Zermatt",3.47,18.41,18.41
@@ -2021,7 +2021,7 @@
 "2020",6454,28.85,34.2,"Hauterive NE","Hauterive (NE)","Hauterive NE",-5.35,-15.64,15.64
 "2021",6455,34.51,36.68,"Le Landeron","Le Landeron","Le Landeron",-2.17,-5.92,5.92
 "2022",6456,28.88,30.5,"Lignières","Lignières","Lignières",-1.62,-5.31,5.31
-"2023",6458,28.87,32.35,"Neuenburg","Neuchâtel","Neuenburg",-3.49,-10.79,10.79
+"2023",6458,28.87,32.35,"Neuenburg","Neuchâtel","Neuchâtel",-3.49,-10.79,10.79
 "2024",6487,28.88,30.5,"Val-de-Ruz","Val-de-Ruz","Val-de-Ruz",-1.62,-5.31,5.31
 "2025",6504,28.88,30.5,"La Côte-aux-Fées","La Côte-aux-Fées","La Côte-aux-Fées",-1.62,-5.31,5.31
 "2026",6511,28.88,30.5,"Les Verrières","Les Verrières","Les Verrières",-1.62,-5.31,5.31
@@ -2034,7 +2034,7 @@
 "2033",6605,24.88,25.13,"Bardonnex","Bardonnex","Bardonnex",-0.25,-0.99,0.99
 "2034",6606,24.88,25.13,"Bellevue","Bellevue","Bellevue",-0.25,-0.99,0.99
 "2035",6607,24.88,25.13,"Bernex","Bernex","Bernex",-0.25,-0.99,0.99
-"2036",6608,24.88,25.13,"CarouGE","Carouge (GE)","CarouGE",-0.25,-0.99,0.99
+"2036",6608,24.88,25.13,"Carouge","Carouge (GE)","Carouge",-0.25,-0.99,0.99
 "2037",6609,24.88,25.13,"Cartigny","Cartigny","Cartigny",-0.25,-0.99,0.99
 "2038",6610,28.69,29.04,"Céligny","Céligny","Céligny",-0.35,-1.21,1.21
 "2039",6611,24.88,25.13,"Chancy","Chancy","Chancy",-0.25,-0.99,0.99
@@ -2079,7 +2079,7 @@
 "2078",6708,28.1,29,"Courrendlin","Courrendlin","Courrendlin",-0.9,-3.1,3.1
 "2079",6709,27.9,28.8,"Courroux","Courroux","Courroux",-0.9,-3.12,3.12
 "2080",6710,27.9,28.8,"Courtételle","Courtételle","Courtételle",-0.9,-3.12,3.12
-"2081",6711,29.69,28.83,"Delsberg","Delémont","Delsberg",0.86,2.98,2.98
+"2081",6711,29.69,28.83,"Delsberg","Delémont","Delémont",0.86,2.98,2.98
 "2082",6712,31.3,31.94,"Develier","Develier","Develier",-0.64,-2,2
 "2083",6713,27.9,28.8,"Ederswiler","Ederswiler","Ederswiler",-0.9,-3.12,3.12
 "2084",6715,27.9,28.8,"Mervelier","Mervelier","Mervelier",-0.9,-3.12,3.12
@@ -2115,7 +2115,7 @@
 "2114",6789,27.9,28.8,"Fahy","Fahy","Fahy",-0.9,-3.12,3.12
 "2115",6790,28.1,29,"Fontenais","Fontenais","Fontenais",-0.9,-3.1,3.1
 "2116",6792,27.9,28.8,"Grandfontaine","Grandfontaine","Grandfontaine",-0.9,-3.12,3.12
-"2117",6800,27.9,28.8,"Pruntrut","Porrentruy","Pruntrut",-0.9,-3.12,3.12
+"2117",6800,27.9,28.8,"Pruntrut","Porrentruy","Porrentruy",-0.9,-3.12,3.12
 "2118",6806,27.9,28.8,"Vendlincourt","Vendlincourt","Vendlincourt",-0.9,-3.12,3.12
 "2119",6807,28.1,28.8,"Basse-Allaine","Basse-Allaine","Basse-Allaine",-0.7,-2.43,2.43
 "2120",6808,27.9,28.8,"Clos du Doubs","Clos du Doubs","Clos du Doubs",-0.9,-3.12,3.12

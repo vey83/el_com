@@ -14,6 +14,7 @@
 library(lubridate)
 library(tidyverse)
 library(futile.logger)
+library(DatawRappr)
 
 source("functions/elcom_api.R")
 source("functions/elcom_tooltip.R")
