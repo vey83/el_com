@@ -17,6 +17,60 @@ query_lindas <- function(query, endpoint = "https://lindas.admin.ch/query") {
     map_dfr(~ as_tibble(map(.x, "value")))
 }
 
+# Get coverage ratios for every operator per community in order to calculate weighted average later
+get_elcom_coverage <- function(year, endpoint = "https://lindas.admin.ch/query") {
+  qry <- sprintf('PREFIX schema: <http://schema.org/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX elcom: <https://energy.ld.admin.ch/elcom/electricityprice/>
+SELECT DISTINCT
+ ?netzbetreiber ?netzbetreiberStrasse ?netzbetreiberPlz ?netzbetreiberOrt
+ ?gemeindeNummer ?gemeindeName ?postleitzahl ?kanton
+ ?coverageRatio
+FROM <https://lindas.admin.ch/elcom/electricityprice>
+FROM <https://lindas.admin.ch/territorial>
+FROM <https://lindas.admin.ch/fso/register>
+WHERE {
+ ?offer a schema:Offer ;
+ schema:temporalCoverage "%d"^^xsd:gYear ;
+ schema:offeredBy ?operator ;
+ schema:areaServed ?municipality .
+ OPTIONAL { ?offer elcom:coverageRatio ?coverageRatio }
+ ?operator a schema:Organization ;
+ schema:name ?netzbetreiber ;
+ schema:address ?address .
+ ?address schema:postalCode ?netzbetreiberPlz ;
+ schema:addressLocality ?netzbetreiberOrt .
+ OPTIONAL { ?address schema:streetAddress ?netzbetreiberStrasse }
+ 
+ {
+ SELECT ?municipality ?gemeindeName ?gemeindeNummer ?kanton
+ (IF(MIN(?plz) = MAX(?plz), MIN(?plz), CONCAT(MIN(?plz), " - ", MAX(?plz))) AS ?postleitzahl)
+                 WHERE {
+ ?municipality schema:name ?gemeindeName ;
+ schema:identifier ?gemeindeNummer ;
+ schema:postalCode ?plz ;
+ schema:containedInPlace ?canton .
+ ?canton a <https://schema.ld.admin.ch/Canton> ;
+ schema:alternateName ?kanton .
+ }
+ GROUP BY ?municipality ?gemeindeName ?gemeindeNummer ?kanton
+ }
+ 
+}
+ORDER BY ?netzbetreiber ?gemeindeNummer', year)
+  
+  raw <- query_lindas(qry, endpoint = endpoint)
+  if (nrow(raw) > 0) {
+    raw <- raw %>% 
+      transmute(netzbetreiber = netzbetreiber, 
+                gemeindeNummer = as.numeric(gemeindeNummer),
+                coverageRatio = as.numeric(coverageRatio)) %>%
+      rename("gemeinde_nummer" = "gemeindeNummer")
+  }
+  return(raw)
+}
+
+
 # ElCom electricity tariffs (price per municipality/operator/category) for a given year,
 # fetched directly from the LINDAS cube instead of a manually downloaded CSV file.
 # https://energy.ld.admin.ch/elcom/electricityprice
@@ -70,8 +124,10 @@ WHERE {
         fixcosts         = as.numeric(fixcosts),
         total            = as.numeric(total)
       )
-    return(raw)
-  } else {
-    return(raw)
-  }
+    coverage <- get_elcom_coverage(year)
+    if (nrow(coverage) > 0) {
+      raw <- raw %>% left_join(coverage, by = c("netzbetreiber", "gemeinde_nummer"))
+    }
+  } 
+  return(raw)
 }

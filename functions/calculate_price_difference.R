@@ -2,12 +2,13 @@ library(tidyverse)
 
 source("functions/elcom_api.R")
 
-# Average price (category H4, standard household) per municipality for a given year
+# Weighted Average price (category H4, standard household) per municipality for a given year
 get_h4_prices <- function(elcom_tariffs) {
   elcom_tariffs %>%
-    filter(kategorie_name == "H4") %>%
+    filter(kategorie_name == "H4", coverageRatio >= 0.25) %>%
     group_by(gemeinde_nummer) %>%
-    summarise(total = mean(total, na.rm = TRUE), .groups = "drop")
+    summarise(total = sum(total * coverageRatio, na.rm = TRUE) / sum(coverageRatio, na.rm = TRUE),
+              .groups = "drop")
 }
 
 # Build dataset for different prices
@@ -29,3 +30,5 @@ get_diff_prices <- function(elcom_tariffs, elcom_tariffs_py, com_names) {
   write.csv(diff_prix_alt, "output/2026_diff_prix_alt.csv")
   return(diff_prix_alt)
 }
+
+

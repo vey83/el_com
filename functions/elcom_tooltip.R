@@ -20,8 +20,16 @@ TEXT_IT <- paste0("<th>Gestori di rete</th>",
 # Function to create tooltips and save whole dataset
 get_elcom_tariffs_tooltip <- function(elec, mediane, lang) {
   #Tooltip
-  elec_tooltip <- elec %>%
-    filter(kategorie_name == "H4") %>%
+  elec_h4 <- elec %>%
+    filter(kategorie_name == "H4")
+
+  weighted_totals <- elec_h4 %>%
+    filter(coverageRatio >= 0.25) %>%
+    group_by(gemeinde_nummer) %>%
+    summarise(total_weighted = sum(total * coverageRatio, na.rm = TRUE) / sum(coverageRatio, na.rm = TRUE),
+              .groups = "drop")
+
+  elec_tooltip <- elec_h4 %>%
     group_by(gemeinde_nummer) %>%
     mutate(
       tooltip = paste0(
@@ -51,6 +59,8 @@ get_elcom_tariffs_tooltip <- function(elec, mediane, lang) {
     ) %>%
     slice(1) %>%
     ungroup() %>%
+    left_join(weighted_totals, by = "gemeinde_nummer") %>%
+    mutate(total = total_weighted) %>%
     select(gemeinde_nummer, gemeinde_f, gemeinde_d, gemeinde_i, total, tooltip)
   
   
