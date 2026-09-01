@@ -104,7 +104,7 @@ while (hour(Sys.time()) < 18) {
     ## send notification about updated charts
     subject <- "Elcom Strompreise: Charts aktualisiert"
     msg <- paste0("Die Grafiken zu den Strompreisen sind aktualisiert worden:\n\n",
-                  paste0("https://datawrapper.dwcdn.net/", charts$id, collapse = "\n"))
+                  paste0(charts$title, ": ", "https://datawrapper.dwcdn.net/", charts$id, collapse = "\n"))
     send_notification(subject, msg, "tt@awp.ch")
     break
   } else {
