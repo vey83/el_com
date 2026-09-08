@@ -18,7 +18,7 @@ getCommunities <- function() {
   ## Get community data
   con <- connectDB(db_name = 'masterdata')
   sqlqry <- "SELECT gemeinde_nr, 
-  gemeinde_d, gemeinde_f, gemeinde_i
+  gemeinde_d, gemeinde_f, gemeinde_i, kanton_short
   FROM sda_votes.communities_metadata;"
   locations <- dbGetQuery(con, sqlqry)
   dbDisconnect(con)

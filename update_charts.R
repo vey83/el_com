@@ -23,7 +23,7 @@ source("functions/datawrapper_functions.R")
 source("functions/general_functions.R")
 
 ## Set years
-year <- 2026
+year <- 2027
 py_year <- year-1
 old_year <- py_year-1
 ## Get list of communities
@@ -66,6 +66,7 @@ while (hour(Sys.time()) < 18) {
     diff_prices_chartdata <- get_diff_prices(elcom_tariffs, elcom_tariffs_py, com_names)
     ## Update charts
     charts <- dw_list_charts_byFolder(api_key = dw_key, folderId = folderId)
+    charts <- charts[!grepl("Ostschweiz", charts$title),]
     tarrif_charts <- charts[!grepl(keyword_diff_charts, charts$title, ignore.case = TRUE),]
     diff_charts <- charts[grepl(keyword_diff_charts, charts$title, ignore.case = TRUE),]
     ## all charts with absolute prices
@@ -82,8 +83,8 @@ while (hour(Sys.time()) < 18) {
         tariffs_chartdata_it
       }
       dw_data_to_chart(data, chart_id = chart_id, api_key = dw_key)
-      dw_publish_chart(chart_id = chart_id, api_key = dw_key, 
-                       return_urls = TRUE, return_object = FALSE)
+      #dw_publish_chart(chart_id = chart_id, api_key = dw_key, 
+      #                 return_urls = TRUE, return_object = FALSE)
     }
     flog.info("Done updating charts with absolute prices")
     ## all charts with price changes
@@ -92,13 +93,13 @@ while (hour(Sys.time()) < 18) {
     for (i in 1:nrow(diff_charts)) {
       chart_id <- diff_charts$id[i]
       dw_update_tooltip_years(chart_id = chart_id, 
-                              old_years = c(py_year, old_year), # Comment for testing
-                              #old_years = c(year, py_year), # only for testing
+                              #old_years = c(py_year, old_year), # Comment for testing
+                              old_years = c(year, py_year), # only for testing
                               new_years = c(year, py_year), 
                               api_key = dw_key)
       dw_data_to_chart(data, chart_id = chart_id, api_key = dw_key)
-      dw_publish_chart(chart_id = chart_id, api_key = dw_key, 
-                       return_urls = TRUE, return_object = FALSE)
+      #dw_publish_chart(chart_id = chart_id, api_key = dw_key, 
+       #                return_urls = TRUE, return_object = FALSE)
     }
     flog.info("Done updating charts with price changes")
     ## send notification about updated charts

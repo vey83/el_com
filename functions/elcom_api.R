@@ -125,9 +125,11 @@ WHERE {
         total            = as.numeric(total)
       )
     coverage <- get_elcom_coverage(year)
+    coverage[is.na(coverage$coverageRatio),]$coverageRatio <- 1
     if (nrow(coverage) > 0) {
-      raw <- raw %>% left_join(coverage, by = c("netzbetreiber", "gemeinde_nummer"))
+      raw <- raw %>% left_join(coverage, by = c("netzbetreiber", "gemeinde_nummer")) 
     }
+    raw[is.na(raw$coverageRatio),]$coverageRatio <- 1
   } 
   return(raw)
 }
